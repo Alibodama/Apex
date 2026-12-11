@@ -1,3 +1,8 @@
+<!-- ALIBODAMA_PROJECT_PREVIEW -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/projects/apex.svg" width="100%" alt="Apex — ALIBODAMA project preview" />
+</div>
+
 <div align="center">
 
 # Apex Panel
